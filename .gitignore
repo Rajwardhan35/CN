@@ -1,0 +1,31 @@
+# Generated executables and binaries
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.lib
+*.a
+*.pyc
+*.pyo
+__pycache__/
+
+# Build and temporary directories
+build/
+bin/
+obj/
+dist/
+*.tmp
+*.temp
+*.log
+
+# Environment and credential files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
